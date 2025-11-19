@@ -2,9 +2,9 @@ import 'dotenv/config';
 import express from 'express';
 import cors from 'cors';
 
-import adminRoutes from "./scr/routes/admin.routes.js";
-import deviceRoutes from "./scr/routes/device.routes.js";
-import authRoutes from "./scr/routes/auth.routes.js";
+import adminRoutes from "./src/routes/admin.routes.js";
+import deviceRoutes from "./src/routes/device.routes.js";
+import authRoutes from "./src/routes/auth.routes.js";
 
 const app = express();
 const PORT = process.env.PORT || 4000;
