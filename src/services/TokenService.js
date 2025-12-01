@@ -26,6 +26,14 @@ export const TokenService = {
     );
   },
 
+  signUserToken(userId, role) {
+    return jwt.sign(
+      { sub: userId, role, type: "user" },
+      process.env.JWT_SECRET,
+      { expiresIn: "2h" }
+    );
+  },
+  
   verify(token) {
     return jwt.verify(token, process.env.JWT_SECRET);
   }
